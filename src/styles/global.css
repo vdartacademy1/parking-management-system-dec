@@ -1,0 +1,166 @@
+/* ====== FONT ====== */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ====== BODY BACKGROUND ====== */
+body {
+  background: linear-gradient(
+    135deg,
+    #e9f0ff,
+    #f7f9fc
+  );
+  color: #1e293b;
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  position: sticky;
+  top: 20px;
+  margin: 20px auto;
+  width: 90%;
+  max-width: 1200px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(15px);
+  border-radius: 60px;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.08);
+}
+
+.navbar h2 {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.navbar .nav-buttons button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 30px;
+  font-weight: 500;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbar .nav-buttons button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+}
+
+.hero-card {
+  width: 100%;
+  max-width: 1100px;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(20px);
+  border-radius: 30px;
+  padding: 60px;
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.1);
+}
+
+.hero-card h1 {
+  font-size: 48px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.hero-card p {
+  font-size: 18px;
+  max-width: 600px;
+  line-height: 1.6;
+  color: #475569;
+}
+
+/* ====== FORM INPUTS ====== */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 1px solid #cbd5f5;
+  outline: none;
+  margin-top: 12px;
+  font-size: 15px;
+  background: white;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #2563eb;
+}
+
+/* ====== BUTTON ====== */
+.primary-btn {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-weight: 500;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.4);
+}
+
+/* ====== SLOT GRID ====== */
+.slot-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.slot-card {
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.slot-available {
+  background: linear-gradient(135deg, #dcfce7, #bbf7d0);
+}
+
+.slot-occupied {
+  background: linear-gradient(135deg, #fee2e2, #fecaca);
+}
+
+/* ====== DASHBOARD CARD ====== */
+.dashboard-card {
+  max-width: 500px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(18px);
+  border-radius: 25px;
+  padding: 30px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-card p {
+  font-size: 16px;
+  margin: 10px 0;
+}
